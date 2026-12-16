@@ -2,8 +2,6 @@
 
 Code and processed data for the manuscript on the **2024 Karachi heat event** and the loss of **sustainable metabolic capacity (METs)** for four groups: young adults and adults over 65, each indoors and outdoors. The analysis attributes the change to climate change and allocates it to individual countries' historical emissions.
 
-> **Manuscript:** [title, journal, DOI: to be added]
-> **Archived release (Zenodo):** [DOI: to be added]
 
 ---
 
