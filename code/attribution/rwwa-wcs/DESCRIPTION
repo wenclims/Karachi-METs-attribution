@@ -1,0 +1,31 @@
+Package: rwwawcs
+Type: Package
+Title: Probabilistic Attribution with Emitter Allocation Following the World Weather Attribution Protocol
+Version: 0.2.0
+Date: 2026-12-16
+Authors@R: c(
+    person("Atta", "Ullah", role = c("aut", "cre"),
+           email = "attaullah.qau@gmail.com",
+           comment = "Emitter attribution extensions"),
+    person("Clair", "Barnes", role = "aut",
+           comment = "Author of the original 'rwwa' package"))
+Description: Extension of the 'rwwa' package for probabilistic extreme event
+    attribution following the World Weather Attribution protocol. It fits
+    non-stationary models with linear or exponential dependence on covariates,
+    synthesises results from observations and climate models, and visualises
+    the results. This version adds functions to allocate the attributed change
+    in event probability and intensity to individual emitters (countries or
+    entities) from their estimated warming contributions, with bootstrapped
+    confidence intervals. It is a modified fork of 'rwwa'
+    <https://github.com/WorldWeatherAttribution/rwwa>.
+License: CC BY-NC 4.0
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.1
+Depends:
+    R (>= 4.0.0),
+    extRemes,
+    plyr,
+    methods,
+    copula,
+    MASS
