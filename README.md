@@ -104,11 +104,55 @@ In the heatwave files, "3H" and "6H" refer to the duration over which the limit 
 - **Emissions:** Jones et al., https://doi.org/10.5281/zenodo.14054503
 - **FaIR calibration:** https://doi.org/10.5281/zenodo.10566813
 
-### Large result files
 
-The bootstrap sample tables (`*_bootstrapped_samples_countries.csv`, about 15 MB each) are not stored in this repository. They are available at **[Zenodo DOI]**, or can be regenerated with step 2.
 
-Interview and focus-group records are not included, to protect participant confidentiality.
+---
+ 
+## Outputs
+ 
+Everything the code produces is written to `outputs/`. The folders are created by the scripts (create them first if a script reports a missing folder).
+ 
+```
+outputs/
+├── 2015_2024_Heatwave/                          from the Gola plot notebooks
+│   └── karachi_heatwave_<year>_<group>_GolaPlot.png          (8 files)
+└── attribution/
+    ├── figures/
+    │   ├── figure1/                             from script 1
+    │   ├── synthesis/                           from script 4 and the confidence-interval notebook
+    │   └── shareofattribution/                  from the share-of-attribution notebook
+    └── tables/
+        ├── observation/                         from script 2
+        ├── models/                              from script 3
+        ├── combined_emission/                   from scripts 2 and 3
+        └── synthesis/                           from script 5
+```
+ 
+`<group>` is one of `Young_Adult_Indoor`, `Young_Adult_Outdoor`, `Over_65_Years_Indoor`, `Over_65_Years_Outdoor`.
+ 
+### Figures
+ 
+| Folder | Files | Content |
+|---|---|---|
+| `2015_2024_Heatwave/` | `karachi_heatwave_<year>_<group>_GolaPlot.png` | Circular (Gola) plots of the allowed activity level for each hour of each heatwave day. These make up Fig. 1. |
+| `attribution/figures/figure1/` | `<dataset>_<group>_min_trend.png`, `_returnlevels.png`, `_det.png` | For each dataset (ERA5, station) and group: the fitted trend with GMST, the return-level plot, and the model diagnostics (24 files). |
+| `attribution/figures/synthesis/` | `KARACHI_<group>_minPR.png`, `KARACHI_<group>_minabs.png` | Country-level synthesis of the probability ratio (PR) and the absolute intensity change (abs). |
+| | `synthesis_PR_forest_plot_<group>.png`, `synthesis_abs_forest_plot_<group>.png` | Forest plots of the top contributing countries with confidence intervals. |
+| `attribution/figures/shareofattribution/` | `synthesis_intensity_four_panel_pct.png` / `.pdf` | Four-panel figure of each country's share of the attributed intensity change (%). |
+ 
+### Tables (all CSV)
+ 
+| Folder | File pattern | Content |
+|---|---|---|
+| `tables/observation/` | `obs_<dataset>_KARACHI_PAKISTAN_<group>_min_bootstrapped_results_countries.csv` | Fitted parameters (mu0, sigma0, alpha_gmst, shape), event magnitude, return period (factual and counterfactual), probabilities and intensity change, each with the 95% confidence interval (2.5%, 97.5%), plus the results for each emitter. |
+| | `..._bootstrapped_samples_countries.csv` | All bootstrap samples behind those intervals (large, about 13 MB each; kept on Zenodo). |
+| `tables/models/` | `models_<model>_KARACHI_<group>_min_rp<N>_bootstrapped_results_countries.csv` | The same results for each of the 10 CMIP6 models. `rp<N>` is the return period (years) used to define the event for that group: 40, 75, 45 and 60 for Over_65 indoor, Over_65 outdoor, Young_Adult indoor and Young_Adult outdoor. |
+| `tables/combined_emission/` | `combined_obs_KARACHI_<group>_min_bootstrapped_results_countries.csv`, `combined_models_...` | Results of all datasets (or all models) in one table per group, with one column set per emitter (estimate, lower, upper). Input for the synthesis. |
+| `tables/synthesis/` | `synthesis_KARACHI_<group>_min.csv` | Final synthesised result for each country: probability ratio (PR) and absolute intensity change (abs), from observations, from models, and combined, with significance and heterogeneity (chi-square) statistics. |
+ 
+Each file name carries the dataset or model, the group and the type of result. Figures and tables for one group can be found by searching for the group name.
+ 
+---
 
 ---
 
