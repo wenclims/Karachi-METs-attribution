@@ -176,7 +176,7 @@ Emitter functions: they support one covariate (GMST), and the covariate must be 
 - Barnes, C. et al. `rwwa` package: https://github.com/WorldWeatherAttribution/rwwa
 - Otto, F. E. L. et al. (2024). Formally combining different lines of evidence in extreme-event attribution. *Advances in Statistical Climatology, Meteorology and Oceanography*, 10, 159–171.
 - Jones, M. W. et al. National contributions to climate change: https://doi.org/10.5281/zenodo.14054503
-- FaIR calibration: *Geoscientific Model Development*, 17, 8569 (2024), https://gmd.copernicus.org/articles/17/8569/2024/ **[use the full reference as in your manuscript]**
+- FaIR calibration: *Geoscientific Model Development*, 17, 8569 (2024), https://gmd.copernicus.org/articles/17/8569/2024/
 - GISTEMP Team. *GISS Surface Temperature Analysis (GISTEMP)*. NASA Goddard Institute for Space Studies. https://data.giss.nasa.gov/gistemp/
 - Hansen, J., Ruedy, R., Sato, M., & Lo, K. (2010). Global surface temperature change. *Reviews of Geophysics*, 48, RG4004.
 
