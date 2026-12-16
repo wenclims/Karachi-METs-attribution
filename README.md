@@ -138,7 +138,7 @@ outputs/
 | `attribution/figures/figure1/` | `<dataset>_<group>_min_trend.png`, `_returnlevels.png`, `_det.png` | For each dataset (ERA5, station) and group: the fitted trend with GMST, the return-level plot, and the model diagnostics (24 files). |
 | `attribution/figures/synthesis/` | `KARACHI_<group>_minPR.png`, `KARACHI_<group>_minabs.png` | Country-level synthesis of the probability ratio (PR) and the absolute intensity change (abs). |
 | | `synthesis_PR_forest_plot_<group>.png`, `synthesis_abs_forest_plot_<group>.png` | Forest plots of the top contributing countries with confidence intervals. |
-| `attribution/figures/shareofattribution/` | `synthesis_intensity_four_panel_pct.png` / `.pdf` | Four-panel figure of each country's share of the attributed intensity change (%). |
+| `attribution/figures/shareofattribution/` | `synthesis_intensity_<group>.png` / `.pdf` | Figure of each country's share of the attributed intensity change (%). |
  
 ### Tables (all CSV)
  
